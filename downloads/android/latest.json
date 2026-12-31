@@ -10,11 +10,13 @@
   "publishedAt": "2026-12-31T07:37:56+08:00",
   "androidHead": "f2018cf",
   "fileName": "yuantu-casepro-android-0.1.77-78.apk",
-  "downloadUrl": "https://csysum-boop.github.io/casepro-support/android.html?v=0.1.77-78-github",
-  "apkUrl": "https://csysum-boop.github.io/casepro-support/downloads/android/yuantu-casepro-android-0.1.77-78.apk",
-  "mirrorUrls": [],
-  "qrUrl": "https://csysum-boop.github.io/casepro-support/downloads/android/yuantu-casepro-android-download-qr.png?v=0.1.77-78-github",
-  "qrTargetUrl": "https://csysum-boop.github.io/casepro-support/downloads/android/yuantu-casepro-android-0.1.77-78.apk",
+  "downloadUrl": "https://yuantu-casepro-downloads-d0255e8-1454163521.tcloudbaseapp.com/android.html?v=0.1.77-78",
+  "apkUrl": "https://yuantu-casepro-downloads-d0255e8-1454163521.tcloudbaseapp.com/downloads/android/yuantu-casepro-android-0.1.77-78.apk",
+  "mirrorUrls": [
+    "https://csysum-boop.github.io/casepro-support/downloads/android/yuantu-casepro-android-0.1.77-78.apk"
+  ],
+  "qrUrl": "https://yuantu-casepro-downloads-d0255e8-1454163521.tcloudbaseapp.com/downloads/android/yuantu-casepro-android-download-qr.png?v=0.1.77-78",
+  "qrTargetUrl": "https://yuantu-casepro-downloads-d0255e8-1454163521.tcloudbaseapp.com/downloads/android/yuantu-casepro-android-0.1.77-78.apk",
   "sha256": "61f5ced5cc895051acd9ae9b35eb4da1b3fd512cd93580f6e0796b661f6d2945",
   "sizeBytes": 82881922,
   "signerSha256": "7ba168d650cb468b708af118172dfab45bf3fba75927a72a687595a1b5711c42",
